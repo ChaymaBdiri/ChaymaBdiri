@@ -44,12 +44,15 @@ I'm passionate about transforming data into meaningful insights and building int
 
 | Project | Description | Technologies |
 |---|---|---|
-| Brain Disease Classification | MRI-based classification with Grad-CAM and PDF reports | Python, CNN |
-| IFRS 9 Credit Risk Modeling | PD, LGD, EAD and ECL modeling | Python, XGBoost |
-| Loan Approval Prediction | Predictive classification models | Python, ML |
-| Insurance Claims Classification | Insurance claims prediction | Python, Logistic Regression |
-| Multivariate Data Mining | PCA, MCA and classification | R, Statistics |
-| R Shiny Data Analysis | Interactive exploratory data analysis | R, Shiny |
+| 🧠 Brain Disease Classification | MRI-based classification with Grad-CAM and PDF reports | Python, CNN, PyTorch |
+| 🏦 IFRS 9 Credit Risk Modeling | PD, LGD, EAD and ECL modeling | Python, XGBoost, Scikit-learn |
+| 📰 Fake News Detection | News text preprocessing and classification | Python, NLP, Scikit-learn |
+| 🤖 LLM Engineering & RAG | Building intelligent applications using LLMs and RAG | LangGraph, RAG, Prompt Engineering |
+| 💬 Natural Language Processing | Text processing, normalization and lemmatization | Python, NLTK |
+| 💳 Loan Approval Prediction | Predictive classification models | Python, Machine Learning |
+| 📊 Insurance Claims Classification | Insurance claims prediction | Python, Logistic Regression |
+| 📈 Multivariate Data Mining | PCA, MCA and classification | R, Statistics |
+| 📉 R Shiny Data Analysis | Interactive exploratory data analysis | R, Shiny |
 
 ---
 
